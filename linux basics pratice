@@ -1,0 +1,63 @@
+     Welcome to the KodeKloud Hands-On lab                              
+    __ ______  ____  ________ __ __    ____  __  ______ 
+   / //_/ __ \/ __ \/ ____/ //_// /   / __ \/ / / / __ \
+  / ,< / / / / / / / __/ / ,<  / /   / / / / / / / / / /
+ / /| / /_/ / /_/ / /___/ /| |/ /___/ /_/ / /_/ / /_/ / 
+/_/ |_\____/_____/_____/_/ |_/_____/\____/\____/_____/  
+                                                        
+        All rights reserved                                             
+bob@caleston-lp10:~$ $ echo $SHELL
+-bash: $: command not found
+bob@caleston-lp10:~$  echo $SHELL
+/bin/bash
+bob@caleston-lp10:~$  chsh
+Password: 
+Changing the login shell for bob
+Enter the new value, or press ENTER for the default
+        Login Shell [/bin/bash]: PRIYA
+chsh: PRIYA is an invalid shell
+bob@caleston-lp10:~$ CHSH
+-bash: CHSH: command not found
+bob@caleston-lp10:~$ chsh
+Password: 
+Changing the login shell for bob
+Enter the new value, or press ENTER for the default
+        Login Shell [/bin/bash]: 
+bob@caleston-lp10:~$ sudo chsh -s /bin/sh bob
+[sudo] password for bob: 
+bob@caleston-lp10:~$ grep "^bob:" /etc/passwd
+bob:x:1001:1001::/home/bob:/bin/sh
+bob@caleston-lp10:~$  echo $SHELL
+/bin/bash
+bob@caleston-lp10:~$ env
+SHELL=/bin/bash
+PWD=/home/bob
+LOGNAME=bob
+HOME=/home/bob
+LANG=C.UTF-8
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:
+TERM=xterm-256color
+USER=bob
+SHLVL=1
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+MAIL=/var/mail/bob
+_=/usr/bin/env
+bob@caleston-lp10:~$ echo "export PROJECT=MERCURY" >> ~/.profile
+bob@caleston-lp10:~$ path
+-bash: path: command not found
+bob@caleston-lp10:~$ echo $path
+
+bob@caleston-lp10:~$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+bob@caleston-lp10:~$ alias up=uptime
+bob@caleston-lp10:~$ up
+ 09:25:42 up  1:01,  0 user,  load average: 2.07, 1.88, 1.95
+bob@caleston-lp10:~$ echo"alias up=uptime" >> ~/.profile
+-bash: echoalias up=uptime: command not found
+bob@caleston-lp10:~$ echo "alias up=uptime" >> ~/.profile
+bob@caleston-lp10:~$ source ~/.profile
+bob@caleston-lp10:~$ up
+ 09:29:05 up  1:04,  0 user,  load average: 3.52, 2.33, 2.09
+bob@caleston-lp10:~$ echo 'PS1="[\$(date +%a\ %b\ %d)]\u@\h:\w\$ "' >> ~/.profile
+bob@caleston-lp10:~$ source ~/.profile
+[Thu May 07]bob@caleston-lp10:~$ 
